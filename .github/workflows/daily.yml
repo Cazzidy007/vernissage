@@ -2,9 +2,13 @@ name: Daily painting
 on:
   schedule:
     # Central time moves with daylight saving, so this runs a few times and the script sends only once, after 6:40 am.
+    # The first run is just after midnight, so the new page is up well before the email. GitHub can start runs late or skip one.
+    - cron: '17 6 * * *'
     - cron: '47 11 * * *'
     - cron: '47 12 * * *'
+    - cron: '17 13 * * *'
     - cron: '17 14 * * *'
+    - cron: '33 15 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -22,6 +26,7 @@ jobs:
       live: ${{ steps.live.outputs.live }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
       - run: python scripts/check.py
@@ -46,6 +51,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
       - run: python scripts/send_brevo.py
