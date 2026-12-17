@@ -1,0 +1,58 @@
+name: Daily painting
+on:
+  schedule:
+    # Central time moves with daylight saving, so this runs a few times and the script sends only once, after 6:40 am.
+    - cron: '47 11 * * *'
+    - cron: '47 12 * * *'
+    - cron: '17 14 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily
+  cancel-in-progress: false
+jobs:
+  hang:
+    runs-on: ubuntu-latest
+    outputs:
+      live: ${{ steps.live.outputs.live }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: python scripts/check.py
+      - id: live
+        run: python -c "import sys; sys.path.insert(0,'scripts'); import vernissage as V; print('live=' + ('yes' if V.hung() else 'no'))" >> "$GITHUB_OUTPUT"
+      - if: steps.live.outputs.live == 'yes'
+        run: python scripts/build_site.py
+      - if: steps.live.outputs.live == 'yes'
+        uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+  publish:
+    needs: hang
+    if: needs.hang.outputs.live == 'yes'
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
+  send:
+    needs: publish
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: python scripts/send_brevo.py
+        env: { BREVO_API_KEY: '${{ secrets.BREVO_API_KEY }}' }
+      - name: Remember what was sent
+        run: |
+          git config user.name "Vernissage"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/log.json
+          git diff --cached --quiet || (git commit -m "Sent $(date -u +%F)" && git pull --rebase && git push)

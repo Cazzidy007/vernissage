@@ -1,0 +1,533 @@
+# wikipedia title|artist|style|look for
+Mona Lisa|Leonardo|RE|Compare the horizon on either side of her head. The left sits lower than the right, so she seems to shift as your eye crosses.
+The Last Supper (Leonardo)|Leonardo|RE|Every ceiling line runs to a single point at Christ's right temple. The apostles fall into four groups of three around him.
+Lady with an Ermine|Leonardo|RE|The animal's twist echoes hers. Both look at someone outside the picture whom we never see.
+Virgin of the Rocks|Leonardo|RE|Follow the hands. Pointing, blessing and sheltering, they pass your eye around the group in a circle.
+Annunciation (Leonardo)|Leonardo|RE|The angel's wings were modeled on a real bird's, not the decorative peacock feathers common at the time.
+Salvator Mundi (Leonardo)|Leonardo|RE|Look at the crystal orb. It barely distorts the robe behind it, a puzzle that has fed the debate over who painted it.
+The Birth of Venus|Botticelli|RE|Her neck is too long and her left shoulder slopes impossibly. Botticelli chose grace over anatomy.
+Primavera (Botticelli)|Botticelli|RE|Read it right to left: the wind god seizes a nymph, and she becomes Flora, scattering flowers.
+Venus and Mars (Botticelli)|Botticelli|RE|The little satyrs are playing with the sleeping god's armor, and one blows a conch shell at his ear.
+The School of Athens|Raphael|RE|The brooding man leaning on a block in front is widely taken to be a portrait of Michelangelo.
+Sistine Madonna|Raphael|RE|The clouds behind the Virgin are full of faint cherub faces. The two famous bored angels are at the very bottom.
+Portrait of Baldassare Castiglione|Raphael|RE|Almost everything is grey, black and white, which makes his blue eyes the brightest color in the room.
+The Transfiguration (Raphael)|Raphael|RE|Two stories are stacked in one picture: calm light above, dark commotion below, joined by pointing arms.
+La Fornarina|Raphael|RE|Raphael signed his name on the ribbon around her upper arm.
+The Marriage of the Virgin (Raphael)|Raphael|RE|The young man in front is snapping his rod over his knee. His didn't flower, so he lost the bride.
+The Creation of Adam|Michelangelo|RE|The fingers don't touch. The narrow gap between them is the whole drama.
+The Last Judgment (Michelangelo)|Michelangelo|RE|Saint Bartholomew holds a flayed skin. The sagging face on it is thought to be Michelangelo's own.
+Doni Tondo|Michelangelo|RE|The bodies are as solid as sculpture and the colors almost metallic, painted by a man who thought of himself as a sculptor.
+The Tempest (Giorgione)|Giorgione|RE|A bolt of lightning cuts the sky between two figures who ignore it, and each other.
+Sleeping Venus (Giorgione)|Giorgione|RE|The line of her body repeats the line of the hills behind her.
+Venus of Urbino|Titian|RE|A small dog sleeps at her feet while maids search a chest behind her. Everyone is busy except her.
+Bacchus and Ariadne|Titian|RE|Find the circle of stars in the top left corner. It is the crown Bacchus gives Ariadne, turned into a constellation.
+Assumption of the Virgin (Titian)|Titian|RE|Red robes form a triangle that pushes your eye from the crowd, up through Mary, to heaven.
+Sacred and Profane Love|Titian|RE|The clothed woman looks the more earthly. The nude, holding a flame, is usually read as the sacred one.
+Pesaro Madonna|Titian|RE|The Virgin sits off center, which was a bold break with altarpiece tradition.
+The Baptism of Christ (Piero della Francesca)|Piero|RE|The dove is shaped like the clouds around it, so it almost disappears into the sky.
+Flagellation of Christ (Piero della Francesca)|Piero|RE|The main event is small and far back. Three calm men in the foreground take up most of the attention, and nobody agrees who they are.
+The Resurrection (Piero della Francesca)|Piero|RE|Trees on the left are bare, trees on the right are in leaf. Christ stands between winter and spring.
+The Holy Trinity (Masaccio)|Masaccio|RE|The painted vault is so convincing that the flat wall seems to open into a real chapel.
+The Tribute Money (Masaccio)|Masaccio|RE|The same man, Saint Peter, appears three times in one scene: asking, fishing, and paying.
+The Expulsion from the Garden of Eden (Masaccio)|Masaccio|RE|Adam hides his face and Eve hides her body. Two kinds of shame in two gestures.
+The Battle of San Romano|Uccello|RE|Broken lances on the ground point to the vanishing point like a drawn perspective grid.
+Saint George and the Dragon (Uccello)|Uccello|RE|The princess already has the dragon on a leash, before the knight has finished.
+The Hunt in the Forest|Uccello|RE|Dogs, deer and riders all rush toward one dark point deep between the trees.
+Lamentation of Christ (Mantegna)|Mantegna|RE|The feet come first. Mantegna made them smaller than true perspective demands so they wouldn't hide the body.
+Portrait of Doge Leonardo Loredan|Bellini|RE|One side of his mouth is stern and the other is softer, so his expression changes with the side you look at.
+Feast of the Gods|Bellini|RE|Bellini painted the figures, and Titian later repainted much of the landscape behind them.
+San Zaccaria Altarpiece|Bellini|RE|The painted columns continue the real ones of the frame, so the chapel appears to extend into the wall.
+An Old Man and his Grandson|Ghirlandaio|RE|The nose is painted without flattery. The child's hand on his chest tells you it doesn't matter.
+Portrait of Giovanna Tornabuoni|Ghirlandaio|RE|The note behind her says art cannot show her character. She had already died when this was painted.
+Delivery of the Keys (Perugino)|Perugino|RE|The paving stones act as a ruler, measuring the distance back to the temple.
+The Ambassadors (Holbein)|Holbein|NR|The smear across the floor is a skull. It snaps into shape only when you stand far to the right.
+Portrait of Henry VIII|Holbein|NR|His shoulders are wider than his stance and fill the frame. It's a portrait designed to intimidate.
+Arnolfini Portrait|Eyck|NR|The mirror on the back wall shows two more people entering the room. One may be the painter.
+Ghent Altarpiece|Eyck|NR|The lamb at the center looks straight at you with strangely human eyes, uncovered by a recent restoration.
+Portrait of a Man (Self Portrait?)|Eyck|NR|It's famous as a red turban, but it's a chaperon, a hood wrapped up around the head.
+Madonna of Chancellor Rolin|Eyck|NR|Two tiny men at the far wall look over the parapet at a city painted house by house.
+The Descent from the Cross (van der Weyden)|Weyden|NR|Mary's fainting body repeats the exact curve of her son's.
+Portrait of a Lady (van der Weyden)|Weyden|NR|The pins holding her sheer veil are painted one by one.
+The Garden of Earthly Delights|Bosch|NR|In hell, on the right, a musical score is written across a sinner's backside.
+Ship of Fools (painting)|Bosch|NR|The mast is a tree, and a face peers out from its leaves.
+The Temptation of St. Anthony (Bosch)|Bosch|NR|Fish fly through the sky carrying passengers. The saint is the only still point in the chaos.
+Death and the Miser|Bosch|NR|Death is already at the door with an arrow, and the man still reaches for the bag of money.
+Netherlandish Proverbs|Bruegel|NR|Over a hundred sayings are acted out. Near the front a man bangs his head against a brick wall.
+The Hunters in the Snow|Bruegel|NR|Look at the hunters' catch: one thin fox. The warmth is all down on the ice.
+Landscape with the Fall of Icarus|Bruegel|NR|Find the legs kicking in the water at lower right. Nobody in the picture has noticed.
+The Tower of Babel (Bruegel)|Bruegel|NR|The tower leans, and its arches don't line up. It's failing before it is finished.
+The Triumph of Death|Bruegel|NR|In the lower right corner two lovers make music, with Death playing along behind them.
+The Peasant Wedding|Bruegel|NR|The bride sits under a paper crown, doing nothing. Count the feet under the serving board and you'll find an odd one.
+Children's Games (Bruegel)|Bruegel|NR|There are more than 80 games here and over 200 children, with barely an adult in sight.
+The Harvesters (painting)|Bruegel|NR|One man sleeps with his legs spread under the tree while the work goes on around him.
+Self-Portrait (Dürer, Munich)|Dürer|NR|He faces us straight on, a pose then mostly reserved for Christ.
+Young Hare|Dürer|NR|There's a window reflected in the hare's eye.
+Great Piece of Turf|Dürer|NR|It's a patch of weeds, seen from an insect's height, with every species identifiable.
+Adam and Eve (Cranach)|Cranach|NR|Cranach's workshop painted this subject dozens of times, each with small changes.
+Isenheim Altarpiece|Grünewald|NR|Christ's skin is covered in sores. The altar served a hospital, so patients saw their own illness on him.
+The Money Changer and His Wife|Matsys|NR|A small round mirror on the table reflects a window and a person outside the scene.
+Judith Slaying Holofernes (Artemisia Gentileschi, Naples)|Gentileschi|BA|The maid is not just watching. She holds him down with her full weight.
+Self-Portrait as the Allegory of Painting|Gentileschi|BA|She paints herself as Painting itself, caught mid-stroke and not looking at us at all.
+Susanna and the Elders (Artemisia Gentileschi, Pommersfelden)|Gentileschi|BA|Most painters made Susanna coy. This one recoils, with her whole body turned away.
+The Calling of St Matthew (Caravaggio)|Caravaggio|BA|The light enters from the same side as Christ. His hand borrows its shape from Michelangelo's Adam.
+Judith Beheading Holofernes (Caravaggio)|Caravaggio|BA|Judith leans away as she cuts, frowning as if the task disgusts her.
+Bacchus (Caravaggio)|Caravaggio|BA|The fruit is overripe and his fingernails are dirty. This god is a boy in costume.
+Medusa (Caravaggio)|Caravaggio|BA|It's painted on a real convex shield, so the head seems to push out at you.
+The Entombment of Christ (Caravaggio)|Caravaggio|BA|The corner of the stone slab juts toward you, as if the body were being lowered into your space.
+Supper at Emmaus (Caravaggio, London)|Caravaggio|BA|The basket of fruit hangs over the table's edge, about to fall.
+David with the Head of Goliath (Caravaggio, Rome)|Caravaggio|BA|Goliath's face is Caravaggio's own.
+Narcissus (Caravaggio)|Caravaggio|BA|The boy and his reflection make a closed circle, with his lit knee at its center.
+The Cardsharps|Caravaggio|BA|The older cheat's glove has holes at the fingertips, to feel marked cards.
+Conversion on the Way to Damascus|Caravaggio|BA|The horse takes up more of the picture than the saint does.
+Las Meninas|Velázquez|BA|The mirror at the back shows the king and queen. They may be standing exactly where you are.
+Rokeby Venus|Velázquez|BA|The face in the mirror is blurred. By the angle, she's looking at you, not at herself.
+Portrait of Innocent X|Velázquez|BA|The pope is said to have called it "too true". Look at the wary eyes.
+The Surrender of Breda|Velázquez|BA|The winner stops the loser from kneeling. The wall of upright lances behind them keeps the peace.
+The Triumph of Bacchus|Velázquez|BA|The god sits among sunburned local drinkers, and one of them grins straight out at us.
+Old Woman Frying Eggs|Velázquez|BA|The egg whites are just turning from clear to white in the oil.
+Juan de Pareja|Velázquez|BA|The sitter was enslaved by the painter, who freed him soon after. He was a painter too.
+The Burial of the Count of Orgaz|Greco|MA|The boy at lower left is the artist's son, with his birth date on his handkerchief.
+View of Toledo|Greco|MA|He moved the cathedral to suit the composition. It's a portrait of a mood, not a map.
+The Nobleman with his Hand on his Chest|Greco|MA|The middle fingers are held together in a gesture that nobody has fully explained.
+Opening of the Fifth Seal|Greco|MA|The figures stretch like flames. Picasso studied this picture before painting Les Demoiselles d'Avignon.
+Madonna with the Long Neck|Parmigianino|MA|At lower right a tiny prophet stands by a row of columns that support nothing.
+Self-portrait in a Convex Mirror|Parmigianino|MA|The hand is huge because it's closest to the mirror. He painted it on a curved panel to complete the trick.
+Venus, Cupid, Folly and Time|Bronzino|MA|The sweet-faced girl behind the laughing boy has a serpent's body and her hands on the wrong arms.
+Portrait of Eleanor of Toledo|Bronzino|MA|The dress is so precisely painted that it outshines the sitter, which was the point.
+Vertumnus (painting)|Arcimboldo|MA|It's an emperor made of produce: the nose is a pear and the ears are corn.
+The Librarian (painting)|Arcimboldo|MA|The beard is made of dusters and the fingers are bookmarks.
+The Wedding at Cana (Veronese)|Veronese|RE|Over a hundred guests, and Christ sits dead center, looking calmly out at us.
+Elevation of the Cross (Rubens)|Rubens|BA|The whole scene runs on one straining diagonal, so you feel the weight being lifted.
+The Garden of Love (Rubens)|Rubens|BA|Cupids are pushing hesitant couples together, literally.
+Consequences of War|Rubens|BA|Venus tries to hold Mars back, and loses. The woman in black is Europe, mourning.
+Charles I at the Hunt|Dyck|BA|Even the horse bows its head to the king.
+Charles I in Three Positions|Dyck|BA|It was painted so that Bernini, in Rome, could carve a bust without meeting the king.
+Et in Arcadia ego (Poussin)|Poussin|BA|The kneeling shepherd's shadow on the tomb looks oddly like a reaper with a scythe.
+A Dance to the Music of Time (painting)|Poussin|BA|The dancers circle while Time plays the lyre. A child at the corner watches sand run through an hourglass.
+The Embarkation of the Queen of Sheba|Claude|BA|The sun itself is in the picture, and everything else is arranged to be lit by it.
+Magdalene with the Smoking Flame|Tour|BA|One flame lights everything. Her hand rests on a skull as if it were ordinary.
+The Card Sharp with the Ace of Diamonds|Tour|BA|Follow the sideways eyes. Everyone at the table is in on it except the boy on the right.
+The Night Watch|Rembrandt|DG|The small glowing girl has a chicken hanging from her belt, a play on the militia's emblem.
+The Anatomy Lesson of Dr. Nicolaes Tulp|Rembrandt|DG|Few of the surgeons are looking at the body. Several study the open textbook at its feet.
+The Storm on the Sea of Galilee|Rembrandt|DG|Count the people in the boat: there are 14. The extra man, holding his cap and looking at us, is Rembrandt.
+The Return of the Prodigal Son (Rembrandt)|Rembrandt|DG|The father's two hands don't match. One seems broad, the other finer, and people have argued over why ever since.
+The Jewish Bride|Rembrandt|DG|The gold sleeve is so thick with paint that it catches real light.
+Self-Portrait with Two Circles|Rembrandt|DG|The hands and brushes are barely a scribble. All the finish went into the face.
+Bathsheba at Her Bath (Rembrandt)|Rembrandt|DG|She has just read King David's letter. Her face is already past it, thinking of what comes next.
+Syndics of the Drapers' Guild|Rembrandt|DG|They all look up as if you've just walked into their meeting.
+Danaë (Rembrandt)|Rembrandt|DG|There's no shower of gold, only warm light. The weeping Cupid above her has his hands tied.
+Belshazzar's Feast (Rembrandt)|Rembrandt|DG|The Hebrew letters are written in columns instead of rows, which is why nobody at the feast can read them.
+Girl with a Pearl Earring|Vermeer|DG|The pearl is only two strokes: a bright highlight above and a soft reflection of her collar below.
+The Milkmaid (Vermeer)|Vermeer|DG|Look at the wall: there's a nail, nail holes and stains. He painted plaster as carefully as the maid.
+View of Delft|Vermeer|DG|The sunlight falls on the town behind, not the buildings in front. It draws you in past the shade.
+The Art of Painting|Vermeer|DG|The painter keeps his back to us. It's thought Vermeer never sold this one.
+The Little Street|Vermeer|DG|Nobody in the picture has a clear face, and it still feels full of life.
+Woman Holding a Balance|Vermeer|DG|The scales are empty. Behind her hangs a Last Judgment, another kind of weighing.
+Girl Reading a Letter at an Open Window|Vermeer|DG|A hidden Cupid on the back wall was uncovered by restorers, which turned it into a love letter.
+The Astronomer (Vermeer)|Vermeer|DG|The book on the table is open to a real text on astronomy that scholars have identified.
+The Music Lesson|Vermeer|DG|The mirror above the instrument shows a glimpse of the artist's easel.
+Laughing Cavalier|Hals|DG|He isn't laughing, and he probably wasn't a cavalier. The sleeve is covered with emblems of love.
+Malle Babbe|Hals|DG|There's an owl on her shoulder, a Dutch symbol of foolishness and drink.
+The Goldfinch (painting)|Fabritius|DG|A thin chain ties the bird to its perch. Up close it dissolves into a few loose strokes.
+The Avenue at Middelharnis|Hobbema|DG|The trees are comically tall and thin, and the straight road pulls you in like a string.
+The Windmill at Wijk bij Duurstede|Ruisdael|DG|The low viewpoint lets a windmill stand against the clouds like a monument.
+The Bull (Potter)|Potter|DG|It's a life-size bull with flies buzzing round its back, a scale once kept for kings.
+The Threatened Swan|Asselijn|DG|The labels turning it into a political symbol were added later. He just painted an angry swan.
+The Proposition (Leyster)|Leyster|DG|She keeps sewing and won't look at the coins he's offering.
+Self-portrait by Judith Leyster|Leyster|DG|She's working on a laughing fiddler. X-rays show that it was first a woman's face.
+The Courtyard of a House in Delft|Hooch|DG|Look down the passage: a woman with her back to us leads your eye out to the street.
+The Feast of Saint Nicholas|Steen|DG|The crying boy got a switch in his shoe instead of a present.
+Pilgrimage to Cythera|Watteau|RO|Are they leaving for the island of love or leaving it? Scholars still argue.
+Pierrot (Watteau)|Watteau|RO|The clown faces us, arms down, doing nothing. The donkey's eye at lower left watches too.
+The Swing (Fragonard)|Fragonard|RO|Her slipper is flying off toward a statue of Cupid, who has a finger to his lips.
+Young Girl Reading|Fragonard|RO|The collar was scratched into wet paint with the wooden end of the brush.
+The Toilette of Venus (Boucher)|Boucher|RO|It was painted for Madame de Pompadour, who had played Venus on stage.
+Boy with a Spinning-Top|Chardin|RO|He has pushed his books aside. Everything in the picture waits for the top to fall.
+The Ray (Chardin)|Chardin|RO|The gutted fish seems to have a human face, and a cat bristles among the oysters.
+The Blue Boy|Gainsborough|RO|He's wearing a costume about 140 years out of date, in tribute to Van Dyck.
+Mr and Mrs Andrews|Gainsborough|RO|There's an unfinished patch in her lap. Nobody knows what was meant to go there.
+The Skating Minister|Raeburn|NE|Look at the skate marks scored into the ice around him.
+Marriage A-la-Mode: 2. The Tête à Tête|Hogarth|RO|The little dog is pulling a lady's cap from the husband's pocket. It isn't his wife's.
+The Shrimp Girl|Hogarth|RO|It's a sketch he never sold, dashed off and more alive than his finished portraits.
+An Experiment on a Bird in the Air Pump|Wright|NE|The scientist looks at you as his hand rests on the valve. Whether the bird lives is up to him.
+A Philosopher Lecturing on the Orrery|Wright|NE|The lamp playing the sun is hidden behind a boy, but every face is lit by it.
+The Nightmare|Fuseli|RM|The horse pushing through the curtain has blank, glowing eyes.
+Watson and the Shark|Copley|NE|The victim survived, lost a leg, and later became Lord Mayor of London. He commissioned the painting.
+The Death of General Wolfe|West|NE|Painting a recent hero in modern uniform, not a toga, caused a stir.
+The Entrance to the Grand Canal, Venice|Canaletto|RO|The gondoliers are just flicks of paint, repeated like handwriting.
+Oath of the Horatii|David|NE|The men are all straight lines and the women all curves. The gap between them is the tragedy.
+The Death of Marat|David|NE|The wooden crate is lettered like a tombstone, with the artist's dedication.
+The Death of Socrates|David|NE|He reaches for the poison without looking at it, because he's still making his point.
+Napoleon Crossing the Alps|David|NE|He really crossed on a mule. Names are carved into the rocks: Bonaparte's beside Hannibal's.
+The Coronation of Napoleon|David|NE|His mother sits in the center balcony. In reality she refused to attend.
+Portrait of Madame Récamier|David|NE|It was never finished. The bare, brushy background is an accident that looks modern.
+The Intervention of the Sabine Women|David|NE|The battle stops because women have put their babies on the ground between the armies.
+Grande Odalisque|Ingres|NE|Critics complained that she had too many vertebrae. Later study suggests five too many.
+The Turkish Bath|Ingres|NE|He was 82 when he finished it. The woman with the lute reuses a back he'd painted 54 years earlier.
+Napoleon I on His Imperial Throne|Ingres|NE|The frontal pose copies images of Zeus and God the Father.
+Princesse de Broglie|Ingres|NE|The satin looks photographic. Her hands, famously, seem boneless.
+Portrait of Madame Vigée Le Brun|Brun|NE|
+Marie Antoinette with a Rose|Brun|NE|She painted it to replace a portrait in a muslin dress that had scandalized Paris.
+The Third of May 1808|Goya|RM|The kneeling man has marks on his palm, like Christ's. The soldiers have no faces at all.
+Saturn Devouring His Son|Goya|RM|Goya painted this straight onto the wall of his own house, and never explained it.
+La maja desnuda|Goya|RM|She meets your eye with no myth to excuse her nakedness, which got Goya questioned by the Inquisition.
+Charles IV of Spain and His Family|Goya|RM|One woman turns her face away. She may stand for a bride who hadn't been chosen yet.
+The Dog (Goya)|Goya|RM|Nearly the whole picture is empty. The dog's head is a smudge, and it's looking up at something.
+Witches' Sabbath (The Great He-Goat)|Goya|RM|A girl in a chair at the far right is set apart from the crowd, waiting her turn.
+The Dog with a Yoke|Goya|RM|
+Wanderer above the Sea of Fog|Friedrich|RM|We see what he sees but never his face, so you can take his place.
+The Monk by the Sea|Friedrich|RM|X-rays show he painted ships and then took them out.
+The Sea of Ice|Friedrich|RM|Find the ship. Its stern is being crushed at the right.
+Chalk Cliffs on Rügen|Friedrich|RM|The white cliffs frame the sea in something close to a heart shape.
+The Abbey in the Oakwood|Friedrich|RM|A line of tiny monks carries a coffin through the ruined door.
+The Raft of the Medusa|Géricault|RM|The rescue ship is a speck on the horizon. Most eyes miss it at first.
+Liberty Leading the People|Delacroix|RM|Find the towers of Notre-Dame in the smoke, with a flag flying from one.
+The Death of Sardanapalus|Delacroix|RM|The king lies perfectly still while everything he owns is destroyed around him.
+Women of Algiers in their Apartment|Delacroix|RM|The servant is turning away while drawing back a curtain, letting us in.
+The Massacre at Chios|Delacroix|RM|There's no hero anywhere in the picture, and critics hated that.
+The Fighting Temeraire|Turner|RM|The old warship is ghostly pale. The little tug pulling her is dark, solid and modern.
+Rain, Steam and Speed – The Great Western Railway|Turner|RM|A hare runs along the track ahead of the engine. It's faint now and easy to miss.
+The Slave Ship|Turner|RM|What looks like debris in the water is hands and chains.
+Snow Storm: Steam-Boat off a Harbour's Mouth|Turner|RM|The whole scene spins around the mast. Turner claimed that he'd been lashed to one to see it.
+The Burning of the Houses of Lords and Commons|Turner|RM|The crowd on the bank are there for the spectacle, and so are you.
+Dido building Carthage|Turner|RM|He left this to the nation on the condition that it hang beside a Claude.
+The Hay Wain|Constable|RM|The little dog on the bank is watching the cart. There's a faint trace of a figure painted out near it.
+Wivenhoe Park (painting)|Constable|RM|He stretched the view sideways to fit in what the owner wanted: house, lake and deer house.
+Salisbury Cathedral from the Meadows|Constable|RM|The rainbow ends at the house of the friend who'd encouraged the picture.
+The Great Day of His Wrath|Martin|RM|The mountains are folding over like a book. A city is sliding down one of them, upside down.
+The Ninth Wave|Aivazovsky|RM|The broken mast is close to a cross, and the light suggests that they'll live.
+The Last Day of Pompeii|Bryullov|RM|The artist put himself in the crowd, carrying a box of paints on his head.
+The Oxbow|Cole|HR|Find the tiny painter among the rocks. He has turned round to look at us.
+The Course of Empire (paintings)|Cole|HR|The same mountain with a boulder on top appears in all five scenes, unmoved.
+The Voyage of Life|Cole|HR|The castle in the sky in Youth is always out of reach: the river bends away from it.
+The Heart of the Andes|Church|HR|He signed it by carving his name into the sunlit tree trunk at lower left.
+Niagara (Frederic Edwin Church)|Church|HR|There's no ground to stand on. You're placed right over the water.
+Twilight in the Wilderness|Church|HR|The red clouds were made possible by new cadmium paints.
+The Icebergs|Church|HR|The broken mast was added later, because buyers found the empty ice too bleak.
+Among the Sierra Nevada, California|Bierstadt|HR|It was painted in Rome, from memory, sketches and imagination.
+The Rocky Mountains, Lander's Peak|Bierstadt|HR|The waterfall is lit like a stage, with the camp kept in the shade.
+Kindred Spirits (painting)|Durand|HR|The two men's names are carved in the birch on the left.
+Fur Traders Descending the Missouri|Bingham|RL|The animal on the bow has been called a cat, a fox and a bear cub.
+Washington Crossing the Delaware (1851 painting)|Leutze|RM|The flag hadn't been designed yet, and standing up in that boat was a bad idea.
+The Gross Clinic|Eakins|RL|The woman on the left, hiding her face, is thought to be the patient's mother.
+The Champion Single Sculls|Eakins|RL|The artist is in it too, rowing away in the distance.
+The Gulf Stream (painting)|Homer|RL|There's a ship on the horizon at upper left. The man is facing the other way.
+Breezing Up (A Fair Wind)|Homer|RL|The boy at the tiller looks to the horizon, not the sail. He already knows this boat.
+Snap the Whip|Homer|RL|Look at the end of the line: boys have already been flung off and are tumbling over.
+The Fog Warning|Homer|RL|The fisherman looks from his heavy catch to the distant ship, and the fog between.
+Whistler's Mother|Whistler|RL|He called it an arrangement in grey and black. The curtain was meant to matter as much as she did.
+Nocturne in Black and Gold – The Falling Rocket|Whistler|RL|A critic said it was a pot of paint flung in the public's face. Whistler sued and won a farthing.
+Symphony in White, No. 1: The White Girl|Whistler|RL|She's standing on a wolf skin whose snarling head is the liveliest thing in the room.
+The Peacock Room|Whistler|RL|The two fighting peacocks are the artist and the patron who refused to pay him.
+The Gleaners|Millet|RL|The rich harvest is far behind them in the sun. They're working on what was left.
+The Angelus (painting)|Millet|RL|Dalí was obsessed with it and believed that the basket hid a child's coffin.
+The Sower (Millet)|Millet|RL|
+The Stone Breakers|Courbet|RL|One is too old for the work, one too young. Neither shows his face. The painting itself was lost in the war.
+A Burial at Ornans|Courbet|RL|It's as big as a history painting, for an ordinary village funeral. That was the scandal.
+The Desperate Man|Courbet|RL|It's Courbet himself, in his twenties. The hands come right up to the glass.
+The Painter's Studio|Courbet|RL|On the right are his friends, on the left everyone else. Baudelaire is reading at the far edge.
+Bonjour, Monsieur Courbet|Courbet|RL|The rich patron takes off his hat to the painter, not the other way round.
+The Third-Class Carriage|Daumier|RL|The grid of lines under the paint shows how he transferred the drawing. He never finished.
+The Horse Fair|Bonheur|RL|She got a police permit to wear trousers so that she could sketch at the market.
+Ploughing in the Nivernais|Bonheur|RL|One ox rolls its eye toward you. It's the liveliest face in the picture.
+Barge Haulers on the Volga|Repin|RL|Only the young man in the middle lifts his head and tugs at his strap.
+Ivan the Terrible and His Son Ivan|Repin|RL|Look at the tsar's eyes. The anger is gone and he's understood what he did.
+Reply of the Zaporozhian Cossacks|Repin|RL|They're writing an insulting letter to a sultan. No two laughs are the same.
+They Did Not Expect Him|Repin|RL|The boy is delighted, the girl doesn't recognize him, and the mother is halfway out of her chair.
+Unexpected Visitors|Repin|RL|
+Portrait of an Unknown Woman|Kramskoi|RL|Nobody knows who she is. She looks down at us from her carriage, so we're the ones being judged.
+Morning in a Pine Forest|Shishkin|RL|The bears were painted by a friend, whose signature was later removed.
+Girl with Peaches|Serov|IM|The peaches are late-summer fruit. He made her sit for over a month.
+The Rooks Have Come Back|Savrasov|RL|The snow is still on the ground, but the birds say that it's spring.
+Moonlit Night on the Dnieper|Kuindzhi|RL|The moonlight was so bright that visitors looked behind the canvas for a lamp.
+The Apotheosis of War|Vereshchagin|RL|The frame is dedicated to all great conquerors, past, present and to come.
+Ophelia (painting)|Millais|PR|The model lay in a bath heated by lamps. They went out, and she caught a severe cold.
+Christ in the House of His Parents|Millais|PR|The wood shavings were real ones, and Dickens thought the whole thing was hideous.
+The Awakening Conscience|Hunt|PR|Under the table a cat is toying with a bird. She has just seen her own situation.
+The Light of the World (painting)|Hunt|PR|The door has no outside handle. It can only be opened from within.
+The Lady of Shalott (painting)|Waterhouse|PR|Three candles stood at the bow. Two have already blown out.
+Hylas and the Nymphs (painting)|Waterhouse|PR|The nymphs all have nearly the same face, which makes it more unnerving.
+Beata Beatrix|Rossetti|PR|A red dove drops a poppy into her hands. It's a memorial to his wife, who died of laudanum.
+Proserpine (Rossetti painting)|Rossetti|PR|One bite is missing from the pomegranate, and that's what trapped her.
+King Cophetua and the Beggar Maid (painting)|Burne-Jones|PR|The king sits lower than the beggar, with his crown in his lap.
+The Golden Stairs|Burne-Jones|PR|There's no story. He wanted the pleasure of a mood, like music.
+Flaming June|Leighton|AC|The plant near her arm is oleander, which is poisonous. Sleep and death sit close together.
+The Roses of Heliogabalus|Alma-Tadema|AC|It's a murder. The guests are being smothered by the petals.
+The Last of England (painting)|Brown|PR|Look for the tiny hand inside her shawl. She's holding a baby.
+The Monarch of the Glen (painting)|Landseer|AC|
+The Fairy Feller's Master-Stroke|Dadd|RM|He worked on it for nine years in an asylum. The axe has still not come down.
+The Derby Day|Frith|AC|The child acrobat at the center has stopped his act to stare at a picnic.
+The Birth of Venus (Bouguereau)|Bouguereau|AC|
+Nymphs and Satyr|Bouguereau|AC|His hooves are dug into the ground. He can't swim, and they're enjoying it.
+The Birth of Venus (Cabanel)|Cabanel|AC|Napoleon III bought it the same year Manet's Luncheon was rejected.
+The Fallen Angel (painting)|Cabanel|AC|A single tear of rage sits at the corner of his eye.
+Pollice Verso (Gérôme)|Gérôme|AC|The thumbs-down gesture in films comes from this picture.
+The Snake Charmer (Gérôme)|Gérôme|AC|
+Truth Coming Out of Her Well|Gérôme|AC|She's holding a whip, and she isn't coming out to be admired.
+Olympia (Manet)|Manet|RL|The black cat at her feet replaced the sleeping dog in Titian's version.
+Le Déjeuner sur l'herbe|Manet|RL|The woman bathing at the back is far too big for her distance.
+A Bar at the Folies-Bergère|Manet|IM|Her reflection is in the wrong place. Also, a pair of green-shoed feet swings at top left.
+The Execution of Emperor Maximilian|Manet|RL|The man loading his rifle at the side looks a lot like Napoleon III.
+The Fifer|Manet|RL|There's almost no shadow and no floor. Critics compared him to a playing card.
+The Railway|Manet|IM|The train is only steam. The girl looks in, and the woman looks at us.
+The Balcony (painting)|Manet|RL|There's a fourth person in the dark behind them, barely visible.
+Impression, Sunrise|Monet|IM|The sun is nearly the same brightness as the clouds around it. In a black and white photo it almost disappears.
+Woman with a Parasol - Madame Monet and Her Son|Monet|IM|The light under her parasol is green, bounced up from the grass.
+The Water-Lily Pond|Monet|IM|
+Water Lilies (Monet series)|Monet|IM|There's no horizon and no bank. You could turn it upside down and hardly know.
+Haystacks (Monet series)|Monet|IM|The shadows are blue and violet. There's no black in them.
+Rouen Cathedral (Monet series)|Monet|IM|He worked on several canvases at once, switching as the light moved.
+La Grenouillère (Monet)|Monet|IM|He and Renoir painted this spot side by side on the same days.
+The Magpie (Monet)|Monet|IM|The snow is hardly white at all. Look for the blue in the fence's shadow.
+Women in the Garden|Monet|IM|He dug a trench to lower the canvas so that he could paint the top outdoors.
+The Beach at Sainte-Adresse|Monet|IM|
+Garden at Sainte-Adresse|Monet|IM|It's built in three flat bands, an idea taken from Japanese prints.
+Poplars (Monet series)|Monet|IM|The trees were due to be cut down, so he paid to keep them standing until he'd finished.
+Bal du moulin de la Galette|Renoir|IM|The sunlight falls in round patches through the leaves, even across the men's backs.
+Luncheon of the Boating Party|Renoir|IM|The woman with the dog is Aline, who later married the painter.
+La Loge|Renoir|IM|She's on display, while he has his glasses pointed up, at another box.
+The Umbrellas (Renoir)|Renoir|IM|He stopped halfway and returned years later. The right side is soft, and the left is crisp.
+Dance at Bougival|Renoir|IM|Look at the floor: cigarette ends, burnt matches and a dropped bunch of violets.
+Two Sisters (On the Terrace)|Renoir|IM|They weren't sisters.
+Girls at the Piano|Renoir|IM|
+L'Absinthe|Degas|IM|The table tops have no legs. They float, like the people behind them.
+The Dance Class (Degas, Musée d'Orsay)|Degas|IM|One dancer on the piano is scratching her back. Nobody is performing for us.
+A Cotton Office in New Orleans|Degas|IM|His uncle is testing the cotton. One brother reads the paper, and another leans on the window.
+The Bellelli Family|Degas|IM|The father sits with his back to us, separated from the others by a table leg.
+Place de la Concorde (Degas)|Degas|IM|The center is empty, and everyone is walking out of the picture.
+Paris Street; Rainy Day|Caillebotte|IM|The lamp post cuts the picture exactly in half. And there's no visible rain.
+Les raboteurs de parquet|Caillebotte|IM|The wood shavings curl like the ironwork in the window.
+The Cradle (Morisot)|Morisot|IM|The mother's bent arm mirrors the baby's.
+Summer's Day (Morisot)|Morisot|IM|
+The Child's Bath|Cassatt|IM|We look down from above, as in a Japanese print.
+Little Girl in a Blue Armchair|Cassatt|IM|She's slumped, bored and real. Degas worked on part of the background.
+The Boating Party|Cassatt|IM|The boatman's dark back is pushed right up against us.
+In the Loge|Cassatt|IM|She's watching the stage. A man across the theater is watching her.
+Boulevard Montmartre (Pissarro)|Pissarro|IM|
+The Boulevard Montmartre at Night|Pissarro|IM|It's his only night scene of the street. The wet road has more light than the sky.
+The Card Players|Cézanne|PI|The bottle marks the middle of the table like a referee.
+Mont Sainte-Victoire and the Viaduct of the Arc River Valley|Cézanne|PI|
+The Large Bathers (Cézanne)|Cézanne|PI|The trees lean in to form a roof, and the bodies lean with them.
+The Basket of Apples|Cézanne|PI|The table's front edge doesn't line up on either side of the cloth.
+A Sunday Afternoon on the Island of La Grande Jatte|Seurat|PI|The lady at right has a monkey on a leash.
+Bathers at Asnières|Seurat|PI|The boy on the right is calling to someone outside the picture.
+The Circus (Seurat)|Seurat|PI|He died before finishing it. Even the hair and moustaches point up, for gaiety.
+The Starry Night|Gogh|PI|The village was invented. He painted the view from memory, by day, in an asylum.
+Sunflowers (Van Gogh series)|Gogh|PI|Most of it is yellow on yellow. Some of those yellows have since turned brown.
+Café Terrace at Night|Gogh|PI|There's no black in this night sky. The stars are in their right places.
+Starry Night Over the Rhône|Gogh|PI|Find the Big Dipper above the gaslights. The couple in the corner have their backs to it.
+The Potato Eaters|Gogh|PI|He wanted the hands to look as if they'd dug the potatoes themselves.
+Wheatfield with Crows|Gogh|PI|Three paths, and none of them leads anywhere. It's often called his last painting, but it wasn't.
+Bedroom in Arles|Gogh|PI|The walls look blue because the red in the purple paint has faded.
+Irises (painting)|Gogh|PI|There's one white iris among all the blue.
+The Night Café|Gogh|PI|The clock says a quarter past midnight. The floor tilts toward you.
+Almond Blossoms|Gogh|PI|It was a present for his newborn nephew, also named Vincent.
+Self-Portrait with Bandaged Ear|Gogh|PI|The bandage looks as if it's on the right ear because he painted from a mirror.
+Portrait of Dr. Gachet|Gogh|PI|The foxglove on the table was a medicine, the sign of a doctor.
+Wheat Field with Cypresses|Gogh|PI|The sky, the hills and the wheat all move in the same rhythm. Only the cypress stands up to it.
+The Red Vineyard|Gogh|PI|It's often said to be the only painting that he sold in his lifetime.
+Where Do We Come From? What Are We? Where Are We Going?|Gauguin|PI|Read it from right to left: a baby, adults, then an old woman.
+Vision After the Sermon|Gauguin|PI|The tree splits the real women from the fight that they're imagining.
+The Yellow Christ|Gauguin|PI|
+Spirit of the Dead Watching|Gauguin|PI|
+Tahitian Women on the Beach|Gauguin|PI|
+At the Moulin Rouge|Toulouse-Lautrec|PI|The tiny man at the back, beside his tall cousin, is the artist.
+The Bed (Toulouse-Lautrec)|Toulouse-Lautrec|PI|
+The Talisman (Sérusier)|Sérusier|PI|It was painted on the lid of a cigar box under Gauguin's direction.
+The Sleeping Gypsy|Rousseau|NA|The lion leaves no footprints in the sand, and neither does she.
+Tiger in a Tropical Storm|Rousseau|NA|He claimed to have seen jungles in Mexico. He really used the Paris botanical gardens.
+The Dream (Rousseau)|Rousseau|NA|Look in the leaves for a lion, a bird, an elephant and a snake charmer.
+The Snake Charmer (Rousseau)|Rousseau|NA|
+The Scream|Munch|EX|The figure isn't screaming. It's covering its ears against a scream running through nature.
+Madonna (Munch)|Munch|EX|
+The Sick Child (Munch)|Munch|EX|The scratched surface came from years of scraping. It's his sister, who died at 15.
+Puberty (Munch)|Munch|EX|The shadow behind her doesn't belong to a girl that size.
+The Dance of Life|Munch|EX|The woman in white, in red and in black may all be the same person.
+Vampire (Munch)|Munch|EX|Munch said that it was just a woman kissing a man on the neck.
+The Sun (Munch)|Munch|EX|
+The Kiss (Klimt)|Klimt|AN|His robe is all rectangles and hers is all circles. Her toes are gripping the edge of a cliff.
+Portrait of Adele Bloch-Bauer I|Klimt|AN|She's holding one hand in the other to hide a crooked finger.
+Judith and the Head of Holofernes|Klimt|AN|The head is cropped at the edge, almost an afterthought.
+Danaë (Klimt painting)|Klimt|AN|
+The Three Ages of Woman (Klimt)|Klimt|AN|
+Death and Life|Klimt|AN|Nobody in the sleeping heap has noticed Death, except one woman whose eyes are open.
+Beethoven Frieze|Klimt|AN|
+The Tree of Life, Stoclet Frieze|Klimt|AN|
+Portrait of Wally|Schiele|EX|
+Self-Portrait with Chinese Lantern Plant|Schiele|EX|
+Death and the Maiden (Schiele)|Schiele|EX|
+The Embrace (Schiele)|Schiele|EX|
+The Bride of the Wind|Kokoschka|EX|She's asleep and he's wide awake. The affair was already ending.
+Isle of the Dead (painting)|Böcklin|SY|Böcklin never explained it. He only said that it should be so quiet that a knock at the door would startle you.
+Jupiter and Semele (Moreau)|Moreau|SY|
+The Cyclops (Redon)|Redon|SY|The giant has no malice. He looks shy, peering over the hill.
+The Apparition (Moreau)|Moreau|SY|
+Madame X (painting)|Sargent|RL|One strap originally hung off her shoulder. The outcry made him repaint it.
+Carnation, Lily, Lily, Rose|Sargent|IM|He painted it for a few minutes each evening, in the only light that would do.
+The Daughters of Edward Darley Boit|Sargent|RL|The older the girl, the further she's slipped into the shadows.
+El Jaleo|Sargent|RL|There's an orange on one of the chairs by the wall.
+Gassed (painting)|Sargent|RL|A football match is going on in the background, seen through the men's legs.
+Midsummer Eve Bonfire on Skagen Beach|Krøyer|IM|
+Hip, Hip, Hurrah!|Krøyer|IM|
+Summer Evening on Skagen's Southern Beach|Krøyer|IM|
+The Wounded Angel|Simberg|SY|The second boy is looking straight at us. Simberg would never say what it meant.
+The Garden of Death|Simberg|SY|
+Midvinterblot|Larsson|AN|
+Midsummer Dance|Zorn|IM|
+The Third of May 1891|Matejko|RL|
+Battle of Grunwald (painting)|Matejko|RL|
+Stańczyk (painting)|Matejko|RL|The jester is the only one who has understood the letter on the table. The ball goes on behind him.
+The Slav Epic|Mucha|AN|
+The Pond (Wyspiański)|Wyspiański|AN|
+Walk on the Beach|Sorolla|IM|The sea fills the whole background, with no sky at all.
+Sad Inheritance|Sorolla|IM|
+Black Square (painting)|Malevich|AB|At its first showing it hung across the corner of the room, where a Russian home keeps its icon.
+Suprematist Composition: White on White|Malevich|AB|The inner square is tilted, off center and very slightly cooler.
+Composition VII (Kandinsky)|Kandinsky|AB|He made over 30 studies, then painted the full canvas in four days.
+Composition VI|Kandinsky|AB|
+Several Circles|Kandinsky|AB|
+Der Blaue Reiter (Kandinsky)|Kandinsky|EX|
+Improvisation 28 (second version)|Kandinsky|AB|
+On White II|Kandinsky|AB|
+Composition VIII|Kandinsky|AB|
+Yellow-Red-Blue|Kandinsky|AB|
+Squares with Concentric Circles|Kandinsky|AB|It was never meant as a finished picture. It was a color test he kept in the studio.
+Composition with Red Blue and Yellow|Mondrian|AB|The black lines aren't all the same thickness, and some stop just short of the edge.
+Evening; Red Tree|Mondrian|EX|
+Gray Tree|Mondrian|CU|The branches are already turning into a grid.
+Victory Boogie Woogie|Mondrian|AB|
+Angelus Novus|Klee|EX|Walter Benjamin owned it and saw in it the angel of history, blown backward into the future.
+Twittering Machine|Klee|EX|The birds are attached to a crank. Turn it and they sing, or fall.
+Senecio (Klee)|Klee|EX|One eyebrow is a triangle, the other a curve, so half the face looks surprised.
+Castle and Sun|Klee|AB|
+Fish Magic|Klee|EX|
+The Large Blue Horses|Marc|EX|The horses' necks and the hills are the same curves.
+Fate of the Animals|Marc|EX|The right third is browner because it was repainted by Paul Klee after a fire.
+The Yellow Cow|Marc|EX|Marc said that yellow was gentle, cheerful and female.
+Blue Horse I|Marc|EX|
+The Tower of Blue Horses|Marc|EX|It's been missing since 1945.
+Tierschicksale|Marc|EX|
+Street, Berlin|Kirchner|EX|
+Self-Portrait as a Soldier|Kirchner|EX|The severed hand is imagined. He never saw combat, and it's his fear of not painting again.
+Lady in a Green Jacket|Macke|EX|
+Promenade (Macke)|Macke|EX|
+Nude Descending a Staircase, No. 2|Duchamp|CU|An angry critic called it an explosion in a shingle factory.
+Dynamism of a Dog on a Leash|Balla|CU|Count the legs, the tails, and the leads.
+The City Rises|Boccioni|CU|The huge red horse is dragging the men rather than the other way round.
+Simultaneous Windows|Delaunay|CU|
+Champs de Mars: The Red Tower|Delaunay|CU|The tower seems to be buckling. It was barely twenty years old.
+Portrait of Picasso|Gris|CU|
+Violin and Candlestick|Braque|CU|
+Houses at l'Estaque|Braque|CU|A critic mocked the little cubes, and a movement got its name.
+Les Demoiselles d'Avignon|Picasso|CU|The two faces on the right were repainted to look like masks, and don't match the others.
+The Old Guitarist|Picasso|EX|A woman's face is hidden under the paint, just above his neck.
+Boy with a Pipe|Picasso|EX|
+Family of Saltimbanques|Picasso|EX|Six people share a space, and not one looks at another.
+Girl with a Mandolin (Fanny Tellier)|Picasso|CU|
+Three Musicians|Picasso|CU|There's a dog under the table. Look for its tail between the clown's legs.
+La Vie (painting)|Picasso|EX|
+Woman with a Hat|Matisse|FA|The face is green, yellow and violet. It was this picture that helped give the Fauves, the wild beasts, their name.
+Dance (Matisse)|Matisse|FA|Two dancers have lost their grip. He stretches the gap so that you want to close it.
+The Red Studio|Matisse|FA|The clock has no hands.
+The Joy of Life|Matisse|FA|The ring of dancers at the back became the subject of his own Dance a few years later.
+The Dessert: Harmony in Red (The Red Room)|Matisse|FA|The pattern climbs off the tablecloth onto the wall. It was first painted blue.
+The Green Stripe|Matisse|FA|The green line does the work of a shadow, dividing light from dark.
+Open Window, Collioure|Matisse|FA|
+Goldfish (Matisse)|Matisse|FA|
+Charing Cross Bridge, London|Derain|FA|
+I and the Village|Chagall|CU|A thin line joins the eye of the man to the eye of the cow.
+Paris Through the Window|Chagall|CU|There's a cat with a human face on the sill, and the train is upside down.
+Nu couché|Modigliani|EX|
+Jeanne Hébuterne (Au chapeau)|Modigliani|EX|
+Christina Olson (painting)|Wyeth|RL|
+American Gothic|Wood|AM|The pitchfork's shape is repeated in the stitching on his overalls. The models were the artist's sister and his dentist.
+Stag at Sharkey's|Bellows|AM|
+New York (Bellows)|Bellows|AM|
+Cliff Dwellers (painting)|Bellows|AM|
+Automat (painting)|Hopper|AM|The window reflects the lights but nothing of the street, and nothing of her.
+House by the Railroad|Hopper|AM|The track cuts off the bottom of the house like a blade. It helped inspire the house in Psycho.
+Chop Suey (painting)|Hopper|AM|
+I Saw the Figure 5 in Gold|Demuth|AM|It's a portrait of a poet, William Carlos Williams. His names are hidden in it.
+Black Iris (painting)|O'Keeffe|AM|
+The Jack Pine|Thomson|AM|
+The West Wind (painting)|Thomson|AM|
+The Avenue in the Rain|Hassam|IM|Flags and street reflections use the same strokes, so the whole avenue ripples.
+Shearing the Rams|Roberts|IM|There's a girl among the men, smiling at us. She's the tar-pot "boy".
+The Pioneer (painting)|McCubbin|IM|Three panels, three times of life. In the last a city has appeared in the distance.
+Spring Frost|Gruner|IM|
+Golden Summer, Eaglemont|Streeton|IM|
+Nymph of the Luo River (painting)|Kaizhi|EA|The same couple appears again and again as the scroll unrolls. You read it like a film.
+Admonitions Scroll|Kaizhi|EA|
+Thirteen Emperors Scroll|Liben|EA|
+Travelers among Mountains and Streams|Kuan|EA|The travelers are tiny, at the lower right. The artist's signature is hidden in the leaves nearby.
+Early Spring (painting)|Guo Xi|EA|You look up, across and down at once. Chinese painters called these the three distances.
+Along the River During the Qingming Festival|Zeduan|EA|At the big bridge a boat is about to hit. Everyone is shouting directions.
+A Thousand Li of Rivers and Mountains|Ximeng|EA|The painter was about 18. The blue and green are ground malachite and azurite.
+Dwelling in the Fuchun Mountains|Gongwang|EA|A collector tried to burn it. It survives in two pieces, in two different museums.
+The Night Revels of Han Xizai|Hongzhong|EA|The host appears in every scene, and he never smiles.
+Auspicious Cranes|Huizong|EA|
+Six Persimmons|Muqi|EA|No two fruits are the same shade. The empty space does half the work.
+Wind God and Thunder God|Sōtatsu|EA|The gods are pushed to the far edges, leaving the gold in the middle empty.
+Pine Trees (Hasegawa Tōhaku)|Tōhaku|EA|Up close, it's a frenzy of rough strokes. Step back and it's mist.
+Irises screen|Kōrin|EA|There's no water and no ground, only the rhythm of the same few stencilled flowers.
+Red and White Plum Blossoms|Kōrin|EA|
+Chinese Lions|Eitoku|EA|
+Cypress Trees|Eitoku|EA|The trunk is too big for the screen, so it runs off the top.
+Mongyu dowondo|Gyeon|EA|It shows a prince's dream. The journey runs from left to right, the reverse of a normal scroll, and ends in a peach orchard.
+Inwangjesaekdo|Jeong|EA|The dark rocks are wet. It had just stopped raining.
+Beauty Looking Back|Moronobu|EA|
+Geumgang jeondo|Jeong|EA|All 12,000 peaks are gathered into one circle.
+Jahangir Preferring a Sufi Shaikh to Kings|Bichitr|SA|At lower left the painter has slipped himself in, holding a picture. He's signed the footstool.
+Bani Thani|Nihâl|SA|
+Shakuntala (Raja Ravi Varma)|Varma|SA|She's pretending to pull a thorn from her foot so that she can look back at her lover.
+Galaxy of Musicians|Varma|SA|Eleven women, each in the dress of a different region of India.
+Lady in the Moonlight|Varma|SA|
+There Comes Papa|Varma|SA|The papa isn't in the picture. All you see is a mother pointing him out to the child.
+Hamsa Damayanti|Varma|SA|
+Bharat Mata (painting)|Tagore|SA|She has four arms and carries a book, rice, cloth and beads, not weapons.
+The Passing of Shah Jahan|Tagore|SA|The dying emperor is looking across the river at the Taj Mahal.
+The Court of Gayumars|Muhammad|IS|Hidden faces, human and animal, are tucked into the rocks.
+The Tortoise Trainer|Hamdi|AC|The tortoises are eating the leaves and ignoring him. It's been read as a joke about reform.
+Wilton Diptych|Unknown|GO|Each angel wears the king's own badge, a white deer.
+Maestà (Duccio)|Duccio|GO|
+Lamentation (The Mourning of Christ)|Giotto|GO|The bare tree and the sloping rock lead down to the two faces.
+Ognissanti Madonna|Giotto|GO|
+Annunciation with St. Margaret and St. Ansanus|Martini|GO|The angel's words are raised in gold, running from his mouth to her ear.
+The Allegory of Good and Bad Government|Lorenzetti|GO|
+Trinity (Andrei Rublev)|Rublev|GO|The space between the three figures makes the shape of a cup.
+Adoration of the Magi (Gentile da Fabriano)|Fabriano|GO|
+The Annunciation (Fra Angelico, San Marco)|Angelico|RE|The painted cell looks like the monks' own, right down the hall.
+Mérode Altarpiece|Campin|NR|In the right panel, Joseph is making mousetraps.
+The Virgin of the Navigators|Fernández|RE|
+Portrait of a Young Girl (Christus)|Christus|NR|
+Portinari Altarpiece|Goes|NR|The shepherds' rough faces amazed Florence when it arrived.
+Saint Francis in the Desert|Bellini|RE|
+Portrait of a Young Woman (Botticelli, Frankfurt)|Botticelli|RE|
+Wheat Field with Crows|Gogh|PI|
+Fighting Forms|Marc|AB|
+The Menin Road (painting)|Nash|EX|
+We Are Making a New World|Nash|EX|The title is bitter. The sun comes up on nothing but mud and stumps.
+The Mud Bath|Bomberg|CU|
+The Cathedral (Kupka)|Kupka|AB|
+Amorpha, Fugue in Two Colors|Kupka|AB|
+Swans (af Klint)|Klint|AB|
+The Ten Largest|Klint|AB|They were painted on the floor, and she asked that they be kept hidden after her death.
+The Swimming Hole|Eakins|RL|
+The Veteran in a New Field|Homer|RL|His army jacket lies at lower right. The scythe made people think of something else.
+Max Schmitt in a Single Scull|Eakins|RL|
+Watson|Copley|NE|
+A Friend in Need (Dogs Playing Poker)|Coolidge|NA|Look under the table: the bulldog is passing an ace with his foot.
+Luncheon on the Grass (Monet)|Monet|IM|
+The Artist's Garden at Vétheuil|Monet|IM|
+Summertime (Cassatt)|Cassatt|IM|
+The Floor Scrapers|Caillebotte|IM|
+Young Man at His Window|Caillebotte|IM|
+The Luncheon (Monet)|Monet|IM|
+Vase with Cornflowers and Poppies|Gogh|PI|
+The Church at Auvers|Gogh|PI|The road splits in front of the church, and the building seems to be melting.
+Olive Trees (Van Gogh series)|Gogh|PI|
+Sorrowing Old Man (At Eternity's Gate)|Gogh|PI|
+The Yellow House|Gogh|PI|His bedroom is the one upstairs with the shutter half closed. A bomb destroyed the building in 1944.
+Portrait of Père Tanguy|Gogh|PI|
+L'Arlésienne (painting)|Gogh|PI|
+The Siesta (van Gogh)|Gogh|PI|

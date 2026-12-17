@@ -1,0 +1,14 @@
+name: Check the Brevo key
+# Confirms the key works and lists the contact lists. Sends nothing.
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/brevo-check.yml']
+permissions: { contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/send_brevo.py --check
+        env: { BREVO_API_KEY: '${{ secrets.BREVO_API_KEY }}' }
