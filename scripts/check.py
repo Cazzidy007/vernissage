@@ -1,6 +1,6 @@
 """Stops the day's run if anything is wrong with the library: repeats, missing images, missing words, or a reordered queue."""
 import datetime as dt, sys
-import vernissage as V
+import email_html as M, vernissage as V
 L, q, log, bad = V.library(), V.load('data/queue.json'), V.load('data/log.json'), []
 ids = q['main'] + q['sunday']
 if len(ids) != len(set(ids)): bad.append('a painting is queued twice')
@@ -14,8 +14,9 @@ for i in ids:
     if any('—' in str(p[k]) for k in ('about', 'story', 'look', 'title')): bad.append(f'{i} has an em dash')
     has = (V.ROOT / f'images/full/{i}.jpg').exists()
     if p.get('modern') and has: bad.append(f'{i} is in copyright and must not have an image here')
-    if not p.get('modern') and not all((V.ROOT / f'images/{k}/{i}.jpg').exists() for k in ('full', 'thumb', 'close')): bad.append(f'{i} is missing a picture')
+    if not p.get('modern') and not all((V.ROOT / f'images/{k}/{i}.jpg').exists() for k in ('full', 'thumb')): bad.append(f'{i} is missing a picture')
     if not p.get('modern') and len(p.get('focus') or []) != 4: bad.append(f'{i} has no close-up points')
+    if not all((V.ROOT / f).exists() for f in M.files(p).values()): bad.append(f'{i} is missing an email picture')
     if p.get('modern') and not p.get('link'): bad.append(f'{i} has no link')
 s = V.start_date() or dt.date(2026, 12, 18)
 seq = V.schedule(s, s + dt.timedelta(days=5000)); got = [i for _, i in seq]

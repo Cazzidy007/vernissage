@@ -23,7 +23,7 @@ A GitHub Action runs all of it every morning. There's no server, database or tra
 
 **Try it locally:** `python scripts/build_site.py --start 2026-11-07 --today 2026-12-16`, then open `dist/index.html`. It needs Python 3.11 or later and nothing else. On Windows, also run `python -m pip install tzdata`.
 
-**Add paintings:** add entries to `data/paintings.json`, put images in `images/full`, `images/thumb` and `images/close` (`tools/process_images.py` makes all three), and add the ids to the **end** of the queue. Reordering days that have already passed would break the no-repeat promise, and `check.py` will refuse it.
+**Add paintings:** add entries to `data/paintings.json`, put images in `images/full` and `images/thumb` (`tools/process_images.py` makes both), render the email panels with `tools/render_mail.py`, and add the ids to the **end** of the queue. Reordering days that have already passed would break the no-repeat promise, and `check.py` will refuse it.
 
 ## Images and text
 

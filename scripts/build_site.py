@@ -5,7 +5,7 @@
 """
 import argparse, datetime as dt, html, json, shutil
 from email.utils import format_datetime
-import vernissage as V
+import email_html as M, vernissage as V
 
 A = argparse.ArgumentParser(); A.add_argument('--out', default='dist'); A.add_argument('--today'); A.add_argument('--start'); A.add_argument('--form', action='store_true', help='show the sign-up form in a preview'); a = A.parse_args()
 C, LIB = V.config(), V.library()
@@ -16,7 +16,7 @@ H = V.schedule(start, today)
 if not H: raise SystemExit('The first painting has not been hung yet.')
 TOTAL = len(V.schedule(start, start + dt.timedelta(days=5000)))
 OUT = V.ROOT / a.out; shutil.rmtree(OUT, ignore_errors=True)
-for d in ('full', 'thumb', 'close'): (OUT / 'images' / d).mkdir(parents=True)
+for d in ('full', 'thumb', 'mail'): (OUT / 'images' / d).mkdir(parents=True)
 e = lambda s: html.escape(str(s or ''), quote=True)
 ARROW = lambda d: f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{"M15 4 7 12l8 8" if d < 0 else "M9 4l8 8-8 8"}"/></svg>'
 size_class = lambda t: ' class="long"' if len(t) > 34 else ' class="mid"' if len(t) > 17 else ''
@@ -87,8 +87,10 @@ def put(path, s): f = OUT / path; f.parent.mkdir(parents=True, exist_ok=True); f
 for i, (d, pid) in enumerate(H):
     p = LIB[pid]
     if not p.get('modern'):
-        for k in (f'full/{pid}.jpg', f'thumb/{pid}.jpg', f'close/{pid}.jpg') + ((f'full/{pid}-strip.jpg',) if p.get('strip') else ()): shutil.copy(V.ROOT / 'images' / k, OUT / 'images' / k)
+        for k in (f'full/{pid}.jpg', f'thumb/{pid}.jpg') + ((f'full/{pid}-strip.jpg',) if p.get('strip') else ()): shutil.copy(V.ROOT / 'images' / k, OUT / 'images' / k)
     put(f'painting/{pid}/index.html', page(f"{p['title']}, {p['artist']}", full(p, d, '../../', i), '../../', p, desc=p['about'], url=f'painting/{pid}/'))
+for _, pid in H[-45:]:  # emails from the last weeks still load these
+    for f in M.files(LIB[pid]).values(): shutil.copy(V.ROOT / f, OUT / f)
 d, pid = H[-1]; p = LIB[pid]
 put('index.html', page(f"{C['name']}: a painting every day", full(p, d, '', len(H)-1, True), '', p, desc=f"Today: {p['title']} by {p['artist']}. {p['look']}"))
 

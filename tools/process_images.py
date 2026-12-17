@@ -3,14 +3,14 @@
     python tools/process_images.py <big scans> <smaller scans> <out.json>
 
 full/    up to 2200 px, for the full-screen view      thumb/   for the film strip and collection
-close/   the "look closer" crop, for the email         *-strip  the whole length of a handscroll
+mail/    made afterwards by render_mail.py              *-strip  the whole length of a handscroll
 """
 import json, math, os, sys
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image, ImageDraw
 Image.MAX_IMAGE_PIXELS = None
 BIG, RAW, RES = sys.argv[1:4]; OUT = 'images'
-FOCUS = json.load(open('tools/focus.json')); QUEUE = json.load(open('data/queue.json'))['main']
+QUEUE = json.load(open('data/queue.json'))['main']
 CUT = {'ophelia', 'the-turkish-bath', 'doni-tondo', 'the-temptation-of-st-anthony', 'virgin-of-the-rocks', 'the-elevation-of-the-cross', 'portinari-altarpiece', 'the-pioneer', 'ognissanti-madonna'}
 TRIM = {'the-starry-night': (.019, .012, .981, .985), 'angelus-novus': (.09, .05, .93, .94), 'black-square': (.01, .01, .99, .99), 'composition-with-red-blue-and-yellow': (.03, .03, .97, .97),
         'les-demoiselles-davignon': (.02, .02, .98, .98), 'the-third-class-carriage': (.01, .015, .985, .98), 'pine-trees': (.02, .045, .98, .955), 'wind-god-and-thunder-god': (.02, .06, .98, .94), 'the-court-of-gayumars': (.06, .03, .94, .97),
@@ -61,11 +61,9 @@ def one(pid):
             if min(im.getpixel((x, y))) > 215: ImageDraw.floodfill(im, (x, y), rgb, thresh=60)
     full = im.copy(); full.thumbnail((2200, 2500), Image.LANCZOS); full.save(f'{OUT}/full/{pid}.jpg', quality=77, progressive=True)
     th = im.copy(); th.thumbnail((1000, 660), Image.LANCZOS); th.save(f'{OUT}/thumb/{pid}.jpg', quality=76, progressive=True)
-    fx, fy = FOCUS[pid][3]; cw = min(W, max(W*.46, min(W, 560)), H*1.6); ch = cw/1.6; x = min(W-cw, max(0, fx*W-cw/2)); y = min(H-ch, max(0, fy*H-ch/2))
-    cl = im.crop((int(x), int(y), int(x+cw), int(y+ch))); cl = cl.resize((1200, 750), Image.LANCZOS) if cl.width > 1200 else cl; cl.save(f'{OUT}/close/{pid}.jpg', quality=76, progressive=True)
     rec.update(ar=round(W/H, 4), pw=full.width, ph=full.height, **col); return pid, rec
 
 if __name__ == '__main__':
-    for d in ('full', 'thumb', 'close'): os.makedirs(f'{OUT}/{d}', exist_ok=True)
+    for d in ('full', 'thumb'): os.makedirs(f'{OUT}/{d}', exist_ok=True)
     with ProcessPoolExecutor(2) as ex: res = dict(ex.map(one, QUEUE))
     json.dump(res, open(RES, 'w'), indent=0); print(len(res))
