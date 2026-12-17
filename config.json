@@ -5,6 +5,5 @@
   "send_after": "06:40",
   "start": null,
   "signup_url": "",
-  "brevo_list_id": null,
-  "sender_email": ""
+  "brevo_list_id": null
 }

@@ -28,14 +28,17 @@ if not pid: sys.exit('The queue has run out. Add more paintings to data/painting
 log = V.load('data/log.json')
 if any(x['date'] == str(day) for x in log): sys.exit(print('Already sent today.'))
 if pid in {x['id'] for x in log}: sys.exit(f'{pid} has been sent before. Was the queue reordered? Only ever add to the end of it.')
-if not (C['brevo_list_id'] and C['sender_email']): sys.exit(print('Subscriber email is not set up yet: config.json needs brevo_list_id and sender_email.'))
+if not C['brevo_list_id']: sys.exit(print('Subscriber email is not set up yet: config.json needs brevo_list_id.'))
+# The address stays out of this public repo: Brevo already knows which sender is verified.
+sender = next((s['email'] for s in api('GET', '/senders').get('senders', []) if s.get('active')), None)
+if not sender: sys.exit('Brevo has no verified sender. Add one under Senders.')
 p = V.library()[pid]
 if not api('GET', f"/contacts/lists/{C['brevo_list_id']}").get('uniqueSubscribers'): print('No subscribers yet, so nothing to send.'); status = 'no subscribers'
 else:
     foot = '<p style="margin:10px 0 0">You signed up for this at Vernissage. <a href="{{ unsubscribe }}" style="color:#4b5054">Unsubscribe</a></p>'
     n = len(V.hung(day))
     body = M.render(p, day, None if p.get('modern') else f"{C['site_url']}images/full/{pid}.jpg", foot)
-    c = api('POST', '/emailCampaigns', dict(name=f'{day} {p["title"]}'[:120], subject=M.subject(p), previewText=(p['look'] or p['about'])[:150], sender=dict(name=C['name'], email=C['sender_email']), htmlContent=body, recipients=dict(listIds=[C['brevo_list_id']])))
+    c = api('POST', '/emailCampaigns', dict(name=f'{day} {p["title"]}'[:120], subject=M.subject(p), previewText=(p['look'] or p['about'])[:150], sender=dict(name=C['name'], email=sender), htmlContent=body, recipients=dict(listIds=[C['brevo_list_id']])))
     api('POST', f"/emailCampaigns/{c['id']}/sendNow"); status = 'sent'; print('Sent:', p['title'])
 log.append(dict(date=str(day), id=pid, status=status))
 (V.ROOT / 'data/log.json').write_text(json.dumps(log, indent=1) + '\n')
