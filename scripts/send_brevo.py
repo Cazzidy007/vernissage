@@ -35,9 +35,9 @@ if not sender: sys.exit('Brevo has no verified sender. Add one under Senders.')
 p = V.library()[pid]
 if not api('GET', f"/contacts/lists/{C['brevo_list_id']}").get('uniqueSubscribers'): print('No subscribers yet, so nothing to send.'); status = 'no subscribers'
 else:
-    foot = '<p style="margin:10px 0 0">You signed up for this at Vernissage. <a href="{{ unsubscribe }}" style="color:#4b5054">Unsubscribe</a></p>'
+    foot = '<p style="margin:10px 0 0">You signed up for this at Vernissage. <a href="{{ unsubscribe }}" style="color:COLOR">Unsubscribe</a></p>'
     n = len(V.hung(day))
-    body = M.render(p, day, None if p.get('modern') else f"{C['site_url']}images/full/{pid}.jpg", foot)
+    body = M.render(p, day, *(None, None) if p.get('modern') else (f"{C['site_url']}images/full/{pid}.jpg", f"{C['site_url']}images/close/{pid}.jpg"), footer=foot)
     c = api('POST', '/emailCampaigns', dict(name=f'{day} {p["title"]}'[:120], subject=M.subject(p), previewText=(p['look'] or p['about'])[:150], sender=dict(name=C['name'], email=sender), htmlContent=body, recipients=dict(listIds=[C['brevo_list_id']])))
     api('POST', f"/emailCampaigns/{c['id']}/sendNow"); status = 'sent'; print('Sent:', p['title'])
 log.append(dict(date=str(day), id=pid, status=status))

@@ -14,7 +14,8 @@ for i in ids:
     if any('—' in str(p[k]) for k in ('about', 'story', 'look', 'title')): bad.append(f'{i} has an em dash')
     has = (V.ROOT / f'images/full/{i}.jpg').exists()
     if p.get('modern') and has: bad.append(f'{i} is in copyright and must not have an image here')
-    if not p.get('modern') and not (has and (V.ROOT / f'images/thumb/{i}.jpg').exists()): bad.append(f'{i} has no image')
+    if not p.get('modern') and not all((V.ROOT / f'images/{k}/{i}.jpg').exists() for k in ('full', 'thumb', 'close')): bad.append(f'{i} is missing a picture')
+    if not p.get('modern') and len(p.get('focus') or []) != 4: bad.append(f'{i} has no close-up points')
     if p.get('modern') and not p.get('link'): bad.append(f'{i} has no link')
 s = V.start_date() or dt.date(2026, 12, 18)
 seq = V.schedule(s, s + dt.timedelta(days=5000)); got = [i for _, i in seq]
